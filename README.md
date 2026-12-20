@@ -8,6 +8,8 @@ Python Backend / AI-разработчик. Делаю API на FastAPI, RAG-с�
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## Чем занимаюсь
 
@@ -29,12 +31,6 @@ Python Backend / AI-разработчик. Делаю API на FastAPI, RAG-с�
 - [Description-generator](https://github.com/Vitaly3278/Description-generator) — генерация продающих описаний товаров по фото (**FastAPI**, React, LLM)
 - [hh_parser](https://github.com/Vitaly3278/hh_parser) — парсинг и аналитика вакансий hh.ru, веб-интерфейс и Telegram-бот (**Flask**, SQLite)
 - [FastApi-CV](https://github.com/Vitaly3278/FastApi-CV) — видеопоток с веб-камеры: детекция лиц, фильтры, WebSocket (**FastAPI**, OpenCV)
-
-### Навигатор дня · Day-Navigator
-
-| [![Обзорная доска «Навигатора дня»](https://raw.githubusercontent.com/Vitaly3278/Day-Navigator/main/docs/screenshots/desktop.png)](https://github.com/Vitaly3278/Day-Navigator) | [![Объяснение подбора новостей](https://raw.githubusercontent.com/Vitaly3278/Day-Navigator/main/docs/screenshots/ranking.png)](https://github.com/Vitaly3278/Day-Navigator) | [![Мобильная версия «Навигатора дня»](https://raw.githubusercontent.com/Vitaly3278/Day-Navigator/main/docs/screenshots/mobile.png)](https://github.com/Vitaly3278/Day-Navigator) |
-| :---: | :---: | :---: |
-| Обзорная доска | Объяснение подбора новостей | Мобильная версия |
 
 ### Сервисный учёт · repair-shop-manager
 
