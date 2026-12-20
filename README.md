@@ -19,9 +19,11 @@ Python Backend / AI-разработчик. Делаю API на FastAPI, RAG-с�
 
 ## Избранные проекты
 
+- [Day-Navigator](https://github.com/Vitaly3278/Day-Navigator) — «Навигатор дня»: личный кабинет с календарём, привычками, адаптивной лентой новостей и персонализацией по оценкам (**React**, TypeScript, FastAPI, SQLite)
+- [repair-shop-manager](https://github.com/Vitaly3278/repair-shop-manager) — «Сервисный учёт»: локальное Windows-приложение для приёма техники в ремонт, управления заказами, печати этикеток и учёта прибыли и расходов
 - [ai-team-dashboard](https://github.com/Vitaly3278/ai-team-dashboard) — командный дашборд: вопросы к LLM, история запросов, пресеты и метрики (**FastAPI**, Vanilla JS)
-- [RAG](https://github.com/Vitaly3278/RAG) — RAG-сервис с self-correction, API, мониторингом и offline-оценкой (**LangGraph**, Qdrant, Ollama, FastAPI)
-- [RAG_search](https://github.com/Vitaly3278/RAG_search) — семантический поиск по векторной базе знаний (**Qdrant**, embeddings, FastAPI)
+- [RAG_self_correcting](https://github.com/Vitaly3278/RAG_self_correcting) — RAG-сервис с self-correction, API, мониторингом и offline-оценкой (**LangGraph**, Qdrant, Ollama, FastAPI)
+- [RAG_semantic_search](https://github.com/Vitaly3278/RAG_semantic_search) — семантический поиск по векторной базе знаний (**Qdrant**, embeddings, FastAPI)
 - [Description-generator](https://github.com/Vitaly3278/Description-generator) — генерация продающих описаний товаров по фото (**FastAPI**, React, LLM)
 - [hh_parser](https://github.com/Vitaly3278/hh_parser) — парсинг и аналитика вакансий hh.ru, веб-интерфейс и Telegram-бот (**Flask**, SQLite)
 - [FastApi-CV](https://github.com/Vitaly3278/FastApi-CV) — видеопоток с веб-камеры: детекция лиц, фильтры, WebSocket (**FastAPI**, OpenCV)
